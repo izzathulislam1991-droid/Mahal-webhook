@@ -37,7 +37,7 @@ app.post('/webhook', async (req, res) => {
         to: from,
         text: { body: reply }
       }, {
-        headers: { 'Authorization': `Bearer ${WHATSAPP_TOKEN}`, 'Content-Type': 'application/json' }
+        headers: { 'Authorization': `Bearer ${ACCESS_TOKEN}`, 'Content-Type': 'application/json' }
       });
     }
     res.sendStatus(200);
